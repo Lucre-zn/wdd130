@@ -176,3 +176,54 @@ header nav a {
 header nav a:hover {
     color: var(--accent2-color);
 }
+
+.submit-button {
+    background-color: var(--accent1-color);
+    color: white;
+    padding: 0.75rem 1rem;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.contact-form form {
+    display: grid;
+    gap: 0.75rem;
+    max-width: 40rem;
+    margin: 0 auto;
+}
+
+.contact-form input[type="text"],
+.contact-form input[type="email"],
+.contact-form textarea {
+    width: 100%;
+    padding: 0.6rem;
+    border: 1px solid #777;
+    border-radius: 4px;
+    font: inherit;
+}
+
+.contact-form fieldset {
+    border: 1px solid #777;
+    padding: 1rem;
+}
+
+.employees {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1rem;
+}
+
+.employees h2 {
+    grid-column: 1 / -1;
+}
+
+.employees figure {
+    margin: 0;
+    text-align: center;
+}
+
+.employees img {
+    width: 100%;
+    height: auto;
+}
