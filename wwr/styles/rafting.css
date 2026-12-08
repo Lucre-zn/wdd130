@@ -258,3 +258,14 @@ main > address p {
     margin: 0.25rem 0;
     padding: 0;
 }
+
+.starting {
+    text-align: center;
+}
+
+.starting img {
+    display: inline-block;
+    margin: 10px;
+    width: 300px;
+    border: 5px solid var(--secondary-color);
+}
