@@ -1,8 +1,8 @@
 :root {
-    --primary-color: #8DC3C5;
-    --secondary-color: #FFA600;
-    --accent1-color: #F24D3A;
-    --accent2-color: #FF9D00;
+    --primary-color: #41BBD9;
+    --secondary-color: #FAFF81;
+    --accent1-color: #8980F5;
+    --accent2-color: #f4e04d;
     --heading-font: "Times New Roman";
     --body-font: Bodoni, Bembo, Akko Rounded;
 }
@@ -70,6 +70,10 @@ article {
     opacity: 0.7;
     background-color: var(--accent1-color);
     color: var(--secondary-color);
+}
+
+.hero p {
+    color: #390040;
 }
 
 article {
