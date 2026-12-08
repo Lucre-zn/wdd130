@@ -266,6 +266,10 @@ main > address p {
 .starting img {
     display: inline-block;
     margin: 10px;
-    width: 300px;
+    width: 500px;
     border: 5px solid var(--secondary-color);
+}
+
+.starting img.contact-logo {
+    width: 335px;
 }
