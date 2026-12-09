@@ -281,3 +281,71 @@ main > address p {
     max-width: 328px;
     margin: 0 auto;
 }
+
+.av-trip {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 1rem;
+    text-align: center;
+    color: #390040;
+}
+
+.box img {
+    display: block;
+    margin: 0px;
+    width: 100%;
+    height: auto;
+    border: 5px solid var(--primary-color);
+    object-fit: cover;
+}
+
+.help-box {
+    background-color: #a79ce8;
+    padding: 2rem;
+    margin: 3rem auto;
+    text-align: center;
+    border-radius: 10px;
+    width: 80%;
+}
+
+.help-box h2 {
+    color: #f6e58d;
+    margin-bottom: 1rem;
+}
+
+.help-box p {
+    color: white;
+    margin-bottom: 1.5rem;
+}
+
+.contact-button {
+    background-color: #f6e58d;
+    color: #4c3c8c;
+    text-decoration: none;
+    padding: 0.75rem 1.5rem;
+    border-radius: 5px;
+    font-weight: bold;
+}
+
+.contact-button:hover {
+    background-color: white;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th,
+td {
+    padding: 0.75rem;
+    border: 1px solid #390040;
+    background-color: #f6e58d;
+}
+
+caption {
+    font-size: 1.5rem;
+    background-color: var(--accent1-color);
+    color: var(--secondary-color);
+    padding: 0.5rem;
+}
